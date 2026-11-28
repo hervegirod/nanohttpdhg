@@ -1,7 +1,7 @@
 ## NanoHTTPD – a tiny web server in Java
 
 *NanoHTTPD* is a light-weight HTTP server designed for embedding in other applications, released under a Modified BSD licence. As the current version which is maintained on 
-github ((https://github.com/NanoHttpd/nanohttpd)) has no updates since July 2019, this version is developed on the https://github.com/hervegirod/nanohttpdhg github repo.
+github (https://github.com/NanoHttpd/nanohttpd) has no updates since July 2019, this version is developed on the https://github.com/hervegirod/nanohttpdhg github repo.
 
 Additionally, is has several improvements on the github reference version, such as:
 - Emit more specific error message if a temp file can not be deleted
